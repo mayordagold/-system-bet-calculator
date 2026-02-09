@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>System Bet Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>System Bet Calculator</h1>
+  </header>
+
+  <main class="container">
+    <div class="section system-info">
+      <label for="systemType">System</label>
+      <select id="systemType" name="systemType">
+        <option value="trixie" title="3 selections, 4 bets (3 doubles + 1 treble)">Trixie</option>
+        <option value="patent" title="3 selections, 7 bets (3 singles + 3 doubles + 1 treble)">Patent</option>
+        <option value="yankee" title="4 selections, 11 bets (6 doubles + 4 trebles + 1 fourfold)">Yankee</option>
+        <option value="lucky15" title="4 selections, 15 bets (4 singles + 6 doubles + 4 trebles + 1 fourfold)">Lucky 15</option>
+        <option value="canadian" title="5 selections, 26 bets (10 doubles + 10 trebles + 5 fourfolds + 1 fivefold)">Canadian (Super Yankee)</option>
+        <option value="lucky31" title="5 selections, 31 bets (5 singles + 10 doubles + 10 trebles + 5 fourfolds + 1 fivefold)">Lucky 31</option>
+        <option value="heinz" title="6 selections, 57 bets (15 doubles + 20 trebles + 15 fourfolds + 6 fivefolds + 1 sixfold)">Heinz</option>
+        <option value="lucky63" title="6 selections, 63 bets (6 singles + 15 doubles + 20 trebles + 15 fourfolds + 6 fivefolds + 1 sixfold)">Lucky 63</option>
+        <option value="superHeinz" title="7 selections, 120 bets (21 doubles + 35 trebles + 35 fourfolds + 21 fivefolds + 7 sixfolds + 1 sevenfold)">Super Heinz</option>
+        <option value="goliath" title="8 selections, 247 bets (28 doubles + 56 trebles + 70 fourfolds + 56 fivefolds + 28 sixfolds + 8 sevenfolds + 1 eightfold)">Goliath</option>
+      </select>
+      <span class="info-icon" title="Trixie: 3 selections, 4 bets
+Patent: 3 selections, 7 bets
+Yankee: 4 selections, 11 bets
+Lucky 15: 4 selections, 15 bets
+Heinz: 6 selections, 57 bets">ℹ️</span>
+    </div>
+
+    <div class="section">
+      <label>Matches and Odds</label>
+      <table id="matchTable">
+        <tbody>
+          <tr>
+            <td><input type="text" value="Arsenal vs Chelsea" /></td>
+            <td><input type="number" step="0.01" value="2.00" /></td>
+            <td><button class="delete">🗑️</button></td>
+          </tr>
+          <tr>
+            <td><input type="text" value="Man City vs Liverpool" /></td>
+            <td><input type="number" step="0.01" value="1.50" /></td>
+            <td><button class="delete">🗑️</button></td>
+          </tr>
+        </tbody>
+      </table>
+      <button id="addMatch">+ Add Match</button>
+    </div>
+
+    <div class="section">
+      <label for="stake">Stake</label>
+      <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+        <input type="number" id="stake" value="1" min="0.01" step="0.01" />
+        <label style="display:flex; align-items:center; gap:6px;">
+          <input type="radio" name="stakeMode" value="perBet" checked /> Per Bet
+        </label>
+        <label style="display:flex; align-items:center; gap:6px;">
+          <input type="radio" name="stakeMode" value="totalBudget" /> Total Budget
+        </label>
+      </div>
+    </div>
+
+    <div class="section">
+      <label>Combinations and Payout</label>
+      <table id="payoutTable">
+        <thead>
+          <tr>
+            <th>Combination Type</th>
+            <th>Bets</th>
+            <th>Stake/Bet</th>
+            <th>Total Stake</th>
+            <th>Potential Return</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <button id="reset">Reset</button>
+    <span class="total">Total Return: $0.00</span>
+    <span class="total-stake">Total Stake: $0.00</span>
+    <span class="bet-count">Total Bets: 0</span>
+    <p class="copyright">© Olumayowa Oginni 2026</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

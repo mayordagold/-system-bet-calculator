@@ -1,0 +1,155 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f9f9f9;
+  color: #333;
+  line-height: 1.5;
+}
+
+.header {
+  background-color: #c40000;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+
+.container {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.section {
+  margin-bottom: 20px;
+}
+
+.section label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+input, select, button {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Error state styling for invalid inputs */
+input.error {
+  border-color: #e53935;
+}
+input.error:focus {
+  box-shadow: 0 0 0 2px rgba(229, 57, 53, 0.2);
+  outline: none;
+}
+
+input[type="text"], input[type="number"], select {
+  width: 100%;
+}
+
+#matchTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 10px;
+}
+
+#matchTable td {
+  padding: 6px;
+}
+
+.delete {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+#addMatch {
+  background-color: #c40000;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#payoutTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+#payoutTable th, #payoutTable td {
+  padding: 10px;
+  text-align: center;
+}
+
+.combo-btn {
+  background-color: #c40000;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.breakdown td {
+  background: #f2f2f2;
+  text-align: left;
+}
+
+.footer {
+  background-color: #c40000;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+.footer .total, .footer .bet-count {
+  font-weight: bold;
+  margin: 0 10px;
+}
+
+#reset {
+  background-color: #fff;
+  color: #c40000;
+  border: 1px solid #fff;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 20px;
+}
+
+.footer p {
+  margin-top: 10px;
+  font-size: 0.9rem;
+}
+
+/* Info icon styling */
+.system-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.info-icon {
+  display: inline-block;
+  font-size: 1.2rem;
+  color: #c40000;
+  cursor: pointer;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.info-icon:hover {
+  transform: scale(1.2);
+  color: #a00000;
+}
